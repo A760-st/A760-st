@@ -1,6 +1,6 @@
 <div align="center">
 
-# Adithya S. Nayak
+# Adithya S Nayak
 
 ### AI/ML Engineer in Training · Software Systems Builder
 
