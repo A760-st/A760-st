@@ -35,7 +35,7 @@ My interests include deep learning, computer vision, generative AI and LLM appli
 
 ## Featured Projects
 
-### [DravyaSetu](https://github.com/A760-st/DravyaSetu)
+### [DravyaSetu](https://github.com/Amrutesh7/DravyaSetu)
 Computer vision system for medicinal plant recognition. My contribution focused on **AI/ML and computer vision**: an EfficientNetV2-S model for 34-class image classification, served through FastAPI, with Grad-CAM explanations, unknown-image detection, and multi-image evidence fusion. The project includes an Azure deployment context.
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![EfficientNetV2](https://img.shields.io/badge/EfficientNetV2-4285F4?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
@@ -92,4 +92,5 @@ B.M.S. Institute of Technology and Management · Expected 2028
 - **GitHub:** [github.com/A760-st](https://github.com/A760-st)
 - **LinkedIn:** [linkedin.com/in/adithya-s-nayak-a355a6340](https://linkedin.com/in/adithya-s-nayak-a355a6340)
 - **Email:** [nayakadithya2005@gmail.com](mailto:nayakadithya2005@gmail.com)
+
 
